@@ -61,14 +61,13 @@ A SQL analysis of two years of orders from **Lumen Home Goods**, a fictional onl
 
 ## Data
 
-Five tables, loaded into SQLite by [`src/build_database.py`](src/build_database.py):
+Five tables, loaded into SQLite by [`src/build_database.py`](src/build_database.py). `marketing_spend` has no foreign key; it joins to customers on acquisition channel and month.
 
 ```mermaid
 erDiagram
     customers ||--o{ orders : places
     orders ||--|{ order_items : contains
-    products ||--o{ order_items : "sold as"
-    marketing_spend }o--o{ customers : "channel (not a key)"
+    products ||--o{ order_items : sold_in
 
     customers {
         int customer_id PK
