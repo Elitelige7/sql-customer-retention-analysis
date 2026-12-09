@@ -1,0 +1,63 @@
+product_id,product_name,category,unit_price,unit_cost
+1001,Ceramic Mixing Bowl Set,Kitchen,47.99,22.82
+1002,Cast Iron Skillet 10in,Kitchen,38.99,15.94
+1003,Bamboo Cutting Board,Kitchen,25.99,11.51
+1004,Stainless Utensil Set,Kitchen,33.99,14.32
+1005,Glass Food Storage Set,Kitchen,41.99,19.6
+1006,Stoneware Dinner Plates (4),Kitchen,55.99,27.59
+1007,Linen Tea Towels (3),Kitchen,21.99,9.97
+1008,Olive Wood Serving Board,Kitchen,43.99,22.54
+1009,Enamel Dutch Oven,Kitchen,88.99,37.44
+1010,Pour-Over Coffee Kit,Kitchen,37.99,16.88
+1011,Silicone Baking Mats (2),Kitchen,17.95,7.7
+1012,Spice Jar Set,Kitchen,31.99,15.27
+1013,Chef's Knife 8in,Kitchen,63.99,25.82
+1014,Glass Carafe,Kitchen,23.99,9.9
+1015,Turkish Cotton Towel Set,Bath,67.99,26.13
+1016,Waffle Bath Robe,Bath,71.99,27.05
+1017,Teak Bath Mat,Bath,48.99,16.88
+1018,Ceramic Soap Dispenser,Bath,18.95,8.23
+1019,Eucalyptus Shower Steamers,Bath,15.95,6.83
+1020,Linen Shower Curtain,Bath,53.99,22.37
+1021,Bamboo Bath Caddy,Bath,35.99,16.32
+1022,Hand Towels (2),Bath,23.99,11.08
+1023,Lavender Bath Salts,Bath,13.95,5.77
+1024,Cotton Washcloths (6),Bath,17.95,8.05
+1025,Percale Sheet Set Queen,Bedding,118.99,59.9
+1026,Percale Sheet Set King,Bedding,138.99,76.93
+1027,Linen Duvet Cover,Bedding,188.99,106.86
+1028,Down-Alternative Comforter,Bedding,148.99,77.19
+1029,Weighted Blanket 15lb,Bedding,128.99,75.23
+1030,Cotton Quilt,Bedding,158.99,91.58
+1031,Memory Foam Pillow,Bedding,58.99,35.34
+1032,Pillowcase Pair,Bedding,38.99,19.71
+1033,Wool Throw Blanket,Bedding,97.99,50.98
+1034,Mattress Protector,Bedding,63.99,32.98
+1035,Ceramic Vase Large,Decor,57.99,24.41
+1036,Woven Wall Hanging,Decor,73.99,29.07
+1037,Framed Botanical Print,Decor,63.99,26.31
+1038,Faux Olive Tree 5ft,Decor,148.99,62.95
+1039,Scented Candle Trio,Decor,35.99,15.18
+1040,Round Wall Mirror,Decor,128.99,59.01
+1041,Jute Area Rug 5x8,Decor,158.99,78.81
+1042,Velvet Throw Pillow,Decor,33.99,14.92
+1043,Brass Picture Frame,Decor,27.99,13.15
+1044,Terracotta Planter Set,Decor,41.99,18.59
+1045,Decorative Tray,Decor,37.99,14.46
+1046,Linen Table Runner,Decor,28.99,13.55
+1047,Rattan Pendant Light,Lighting,118.99,69.08
+1048,Ceramic Table Lamp,Lighting,97.99,58.12
+1049,Arc Floor Lamp,Lighting,228.99,129.59
+1050,LED String Lights,Lighting,23.99,13.92
+1051,Brass Wall Sconce,Lighting,88.99,54.39
+1052,Paper Lantern Shade,Lighting,31.99,17.99
+1053,Dimmable Desk Lamp,Lighting,58.99,37.75
+1054,Smart Bulb 4-Pack,Lighting,44.99,29.57
+1055,Woven Storage Baskets (3),Storage,53.99,28.61
+1056,Under-Bed Storage Bins,Storage,38.99,22.56
+1057,Floating Wall Shelves,Storage,63.99,32.16
+1058,Entryway Shoe Rack,Storage,78.99,42.46
+1059,Linen Closet Organizers,Storage,45.99,25.14
+1060,Acrylic Drawer Dividers,Storage,21.99,12.27
+1061,Canvas Laundry Hamper,Storage,33.99,17.39
+1062,Over-Door Hooks,Storage,17.95,9.86
